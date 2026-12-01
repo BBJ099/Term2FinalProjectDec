@@ -1,0 +1,476 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 10px;
+  background: #21153f;
+  color: #292929;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+
+
+.header {
+  padding: 30px;
+  text-align: center;
+  background-color: rgb(22, 9, 54);
+}
+
+.header h1{
+  color: white;
+  font-size: 50px;
+  line-height: 1.15;
+
+}
+
+.header p {
+  margin: 8px auto 0;
+  max-width: 650px;
+  color: white;
+}
+
+.header .eyebrow {
+  color: #5c6ac4;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: #060b18a1;
+}
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.topnav a:hover,
+.topnav a:focus-visible {
+  background-color: #ddd;
+  color: #111;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 75%;
+}
+
+/* Right column */
+.rightcolumn {
+  float: left;
+  width: 25%;
+  background: #21153f;
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+.img1 {
+ background-image: url("zeus1.jpg");
+  width: 300px;
+  height: 300px;
+  background-position: center;
+  background-size: cover;
+}
+
+.img2 {
+ background-image: url("family.jpg");
+  width: 450px;
+  height: 300px;
+  background-position: center;
+  background-size: cover;
+} 
+
+.img3 {
+ background-image: url("friends.jpg");
+  width: 400px;
+  height: 400px;
+  background-position: center;
+  background-size: cover;
+} 
+
+.img4 {
+ background-image: url("medang.jpeg");
+  width: 400px;
+  height: 500px;
+  background-position: center;
+  background-size: cover;
+} 
+
+.img5 {
+ background-image: url("beat.jpg");
+  width: 400px;
+  height: 400px;
+  background-position: center;
+  background-size: cover;
+} 
+
+.img6 {
+ background-image: url("westbrook.webp");
+  width: 300px;
+  height: 300px;
+  background-position: center;
+  background-size: cover;
+} 
+
+.vid1 {
+   width: 100%;             /* Fills the width of your About Me card */
+  aspect-ratio: 1 / 1;     /* Forces the video container into a 1:1 square */
+  object-fit: cover;       /* Crops the top/bottom evenly so it doesn't stretch */
+  object-position: center; /* Keeps your face centered in the square */
+  border-radius: 10px;
+  display: block;
+  pointer-events: none;
+}
+
+.favorite-tile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+  padding: 10px 12px;
+  background: #21153f;
+}
+
+.favorite-tile span {
+  color: #5c6ac4;
+  font-size: 1.5rem;
+}
+
+.favorite-tile p {
+  margin: 0;
+}
+
+.card {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: rgb(22, 9, 54);
+  overflow-wrap: anywhere;
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  line-height: 1.3;
+  color: white;
+}
+
+.card h5 {
+  color: white;
+  margin: -8px 0 16px;
+  color: #777;
+  font-weight: 400;
+}
+
+.card p {
+  color: white;
+}
+
+.card li {
+  color: white;
+}
+
+.card p:last-child {
+  color: white;
+  margin-bottom: 0;
+}
+
+.back-to-top {
+  color: #4654ad;
+  font-weight: 700;
+}
+
+.profile-banner,
+.about-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 24px;
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: linear-gradient(120deg, #5c6ac4, #8994d5);
+}
+
+.profile-banner {
+  min-height: 170px;
+  font-size: 1.4rem;
+}
+
+.about-art {
+  min-height: 100px;
+  border-radius: 2px;
+  background: linear-gradient(120deg, #8290cc, #b0b8df);
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.footer {
+  margin-top: 20px;
+  padding: 20px;
+  background: rgb(22, 9, 54);
+  text-align: center;
+}
+
+.footer h2,
+.footer p {
+  margin: 4px 0;
+  color:white
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+
+/* Scope the background and font only to the card widget */
+.sudoku-widget {
+  font-family: "Outfit", sans-serif;
+  background: linear-gradient(145deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #e8e8e8;
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  display: flex;
+  justify-content: center;
+  position: relative; /* Keeps overlays contained */
+  overflow: hidden;
+}
+
+.sudoku-widget *,
+.sudoku-widget *::before,
+.sudoku-widget *::after {
+  box-sizing: border-box;
+}
+
+.sudoku-widget .wrapper {
+  width: 100%;
+  max-width: 460px; /* Fits comfortably inside a blog card */
+}
+
+/* ---------- Level selection ---------- */
+.sudoku-widget .level-screen {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.sudoku-widget .level-screen h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  background: linear-gradient(135deg, #e94560, #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sudoku-widget .level-screen p {
+  margin: 0 0 1.5rem;
+  color: #a0a0b0;
+}
+
+.sudoku-widget .level-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 220px;
+  margin: 0 auto;
+}
+
+.sudoku-widget .level-btn {
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 0.8rem 1.25rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  color: #1a1a2e;
+}
+
+.sudoku-widget .level-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.sudoku-widget .level-btn[data-level="easy"] { background: linear-gradient(135deg, #6bcb77, #4ade80); }
+.sudoku-widget .level-btn[data-level="medium"] { background: linear-gradient(135deg, #ffd93d, #fbbf24); }
+.sudoku-widget .level-btn[data-level="hard"] { background: linear-gradient(135deg, #e94560, #ef4444); color: #fff; }
+
+/* ---------- Game screen ---------- */
+.sudoku-widget .hidden {
+  display: none !important;
+}
+
+.sudoku-widget .header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  background: transparent; /* Prevents inheriting your site's header background */
+  padding: 0;
+}
+
+.sudoku-widget .header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  background: linear-gradient(135deg, #e94560, #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sudoku-widget .toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.sudoku-widget .timer {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: #a0a0b0;
+}
+
+.sudoku-widget .level-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #c0c0d0;
+}
+
+.sudoku-widget .btn {
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.45rem 0.85rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #e94560;
+  color: #fff;
+}
+
+.sudoku-widget .btn-ghost {
+  background: transparent;
+  color: #a0a0b0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sudoku-widget .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e8e8e8;
+}
+
+/* ---------- Board & Number Pad ---------- */
+.sudoku-widget .board-wrapper {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sudoku-widget .board {
+  display: grid;
+  aspect-ratio: 1;
+  max-width: 100%;
+  margin: 0 auto;
+  border: 2px solid #e94560;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0d0d1a;
+}
+
+.sudoku-widget .cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(0.85rem, 3vw, 1.15rem);
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+}
+
+.sudoku-widget .cell.given { background: rgba(233, 69, 96, 0.12); color: #ff8a9e; cursor: default; }
+.sudoku-widget .cell.user { color: #e8e8e8; }
+.sudoku-widget .cell.selected { background: rgba(233, 69, 96, 0.35); outline: 2px solid #e94560; outline-offset: -2px; }
+.sudoku-widget .cell.same-number { background: rgba(233, 69, 96, 0.2); }
+.sudoku-widget .cell.error { color: #ef4444; background: rgba(239, 68, 68, 0.15); }
+.sudoku-widget .cell.cell-edge-r { border-right: 2px solid rgba(255, 255, 255, 0.2); }
+.sudoku-widget .cell.cell-edge-b { border-bottom: 2px solid rgba(255, 255, 255, 0.2); }
+
+.sudoku-widget .number-pad {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.4rem;
+}
+
+.sudoku-widget .num-btn {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.55rem;
+  border-radius: 8px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e8e8e8;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sudoku-widget .num-btn:hover { background: rgba(255, 255, 255, 0.15); }
+.sudoku-widget .num-btn-clear { grid-column: span 2; background: rgba(239, 68, 68, 0.2); color: #f87171; border-color: rgba(239, 68, 68, 0.3); }
+
+/* ---------- Win Overlay (Contained inside the card!) ---------- */
+.sudoku-widget .win-overlay {
+  position: absolute; /* Changed from 'fixed' so it only covers the card, not your whole screen */
+  inset: 0;
+  background: rgba(13, 13, 26, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  padding: 1rem;
+}
+
+.sudoku-widget .win-box {
+  background: linear-gradient(145deg, #1a1a2e, #16213e);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  width: 90%;
+  max-width: 280px;
+}

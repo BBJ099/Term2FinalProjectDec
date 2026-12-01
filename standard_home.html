@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Portfolio</title>
+
+ <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<div class="header" id="home">
+ <p class="eyebrow">MY PERSONAL PORTFOLIO</p>
+  <h1>Getting to Know Me</h1>
+  <p>A little about my story, the people I care about, and the future I’m working toward.</p>
+</div>
+
+
+ <nav class="topnav" aria-label="Main navigation">
+    <a href="#who-am-i">Who Am I?</a>
+    <a href="#family">My Family</a>
+    <a href="#friends">My Friends</a>
+    <a href="#my-circle">My Other Circle</a>
+    <a href="#interests">Interests</a>
+    <a href="#dreams">My Dreams</a>
+    <a href="#games">Games</a>
+    <a href="#lessons">Term 2 Lessons</a>
+  </nav>
+
+<div class="row">
+  <div class="leftcolumn">
+    <article class="card" id="who-am-i">
+      <h2>Who Am I?</h2>
+      <h5>A quick introduction</h5>
+      <div class="img1"></div>
+      <p>Hello! I’m <strong>Zeus Rammstein Briosos</strong>, and I’m happy you’re here.</p>
+      <p>I live in Barangay Halang. I’m the youngest of four siblings and the tallest! My mom is Filipino, and my dad is half Japanese, so I’m 25% Japanese. I love learning, spending time with people I care about, and finding new things to be excited about. This website is a snapshot of the people, interests, and goals that make me who I am.</p>
+    </article>
+
+    <article class="card" id="family">
+      <h2>My Family</h2>
+        <h5>The people who will always be in my corner</h5>
+      <div class="img2"></div>
+      <p>My family is an important part of my life. I have three siblings: one brother and two sisters. I’m the youngest, but somehow I’m also the tallest! My mom is Filipino, and my dad is half Japanese, which means I’m 25% Japanese.</p>
+        <p>I also have family in the UK, including a five-year-old niece I haven’t met yet. I hope to visit them one day, and that gives me even more motivation to work hard and do well in life.</p>
+    </article>
+
+    <article class="card" id="friends">
+      <h2>My Friends</h2>
+        <h5>Good company makes every memory better</h5>
+      <div class="img3"></div>
+      <p>I love my friends at school. They bring laughter, encouragement, and good memories into my life, and I’m grateful to have them around.</p>
+        <p>Spending time with my friends reminds me how much the people around me matter. I’m glad to share school life, laughs, and everyday moments with them.</p>
+    </article>
+
+    <article class="card" id="my-circle">
+      <h2>My Other Circle</h2>
+        <h5>Relatives, classmates, and people who inspire me</h5>
+      <div class="img4"></div>
+      <p>My circle includes relatives, classmates, and the family I have in the UK. I have a five-year-old niece there whom I haven’t met yet, and I hope I’ll get to visit her and the rest of my family in the future.</p>
+        <p>Thinking about meeting them inspires me to do well in life and keep working toward my goals.</p>
+    </article>
+
+    <article class="card" id="interests">
+      <h2>Hobbies &amp; Other Activities</h2>
+        <h5>Things I enjoy doing in my free time</h5>
+      <div class="img5"></div>
+      <p>I have seven pets: three dogs and four cats, and I’m a big cat lover. I also love singing, working out, and playing basketball. I’m a big NBA and football (soccer) fan, and my idol is Russell Westbrook because he brings joy and energy into my life. I love English, online games, and computers, too.</p>
+      <ul class="interest-list">
+          <li><strong>Creative style:</strong> I enjoy wearing eyeliner as a guy and painting my nails. These are ways I like to express myself.</li>
+          <li><strong>Active time:</strong> Working out, playing basketball, and following sports.</li>
+          <li><strong>Relaxing time:</strong> Singing, playing online games, and spending time with my pets.</li>
+        </ul>
+    </article>
+
+    <article class="card" id="dreams">
+      <h2>My Dreams &amp; Ambitions</h2>
+        <h5>Small steps toward a bright future</h5>
+      <div class="img6"></div>
+      <p>I’ve loved computers since I was little because they have always fascinated me. In the future, I want to become a computer engineer or computer scientist and build my own gaming setup.</p>
+        <p>I also hope to visit my family in the UK and meet my five-year-old niece for the first time. These dreams inspire me to keep learning, work hard, and take steps toward a future I’m excited about.</p>
+    </article>
+
+     <article class="card" id="games">
+  <h2>My Favorite Game</h2>
+  <h5>Take a quick brain break</h5>
+
+  <!-- Scoped container for the game -->
+  <div class="sudoku-widget">
+    <div class="wrapper">
+      
+      <!-- Level Selection Screen -->
+      <div class="level-screen" id="levelScreen">
+        <h1>Sudoku</h1>
+        <p>Choose difficulty</p>
+        <div class="level-buttons">
+          <button class="level-btn" data-level="easy">Easy</button>
+          <button class="level-btn" data-level="medium">Medium</button>
+          <button class="level-btn" data-level="hard">Hard</button>
+        </div>
+      </div>
+
+      <!-- Active Game Screen -->
+      <div class="game-screen hidden" id="gameScreen">
+        <div class="header">
+          <h1>Sudoku</h1>
+          <div class="toolbar">
+            <span class="timer" id="timer">0:00</span>
+            <span class="level-badge" id="levelBadge">Easy</span>
+            <button class="btn btn-ghost" id="newGameBtn">New Game</button>
+            <button class="btn btn-ghost" id="changeLevelBtn">Change Level</button>
+          </div>
+        </div>
+
+        <div class="game-container">
+          <div class="board-wrapper">
+            <div class="board" id="board"></div>
+          </div>
+
+          <div class="number-pad" id="numberPad">
+            <button class="num-btn" data-num="1">1</button>
+            <button class="num-btn" data-num="2">2</button>
+            <button class="num-btn" data-num="3">3</button>
+            <button class="num-btn" data-num="4">4</button>
+            <button class="num-btn" data-num="5">5</button>
+            <button class="num-btn" data-num="6">6</button>
+            <button class="num-btn" data-num="7">7</button>
+            <button class="num-btn" data-num="8">8</button>
+            <button class="num-btn" data-num="9">9</button>
+            <button class="num-btn num-btn-clear" data-num="0">Clear</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Win Overlay -->
+      <div class="win-overlay hidden" id="winOverlay">
+        <div class="win-box">
+          <h2>You solved it!</h2>
+          <p class="win-time" id="winTime">Time: 0:00</p>
+          <button class="btn btn-large" id="playAgainBtn">Play Again</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</article>
+
+<article class="card" id="lessons">
+      <h2>Lessons Learned from Term 2</h2>
+        <h5>What I learned while building for the web</h5>
+      <p>This term, I learned that HTML gives a webpage its structure, CSS controls its appearance, and JavaScript can make it interactive. I practiced organizing content with headings, paragraphs, links, and sections, then styling layouts and making them adapt to different screen sizes.</p>
+        <p>I also learned to think through problems step by step, test my work, and make improvements when something doesn’t look or behave as expected. Building this portfolio helped me bring those skills together in one project.</p>
+    </article>
+
+  </div>
+
+  <aside class="rightcolumn">
+      <article class="card">
+        <h2>About Me</h2>
+        <video class="vid1" autoplay muted loop playsinline>
+  <source src="makeup.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+        <p>I’m <strong>Zeus Rammstein Briosos</strong>—a student, a learner, a big cat lover, and a future computer engineer or scientist.</p>
+      </article>
+
+  <article class="card">
+        <h3>Quick Facts</h3>
+        <ul class="facts-list">
+          <li><strong>From:</strong> Barangay Halang</li>
+          <li><strong>Pets:</strong> 3 dogs and 4 cats</li>
+          <li><strong>Favorite subject:</strong> English</li>
+          <li><strong>Big goal:</strong> Become a computer engineer or scientist</li>
+        </ul>
+        <video class="vid1" autoplay muted loop playsinline>
+  <source src="computer.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+      </article>
+
+      <article class="card">
+        <h3>A Few Favorites</h3>
+        <div class="favorite-tile"><span aria-hidden="true">♪</span><p>My sports idol: Russell Westbrook</p></div>
+        <div class="favorite-tile"><span aria-hidden="true">✦</span><p>Sports I love: NBA basketball and football (soccer)</p></div>
+        <div class="favorite-tile"><span aria-hidden="true">♡</span><p>Something that brings me joy: My pets, friends, and online games</p></div>
+      </article>
+  <video class="vid1" autoplay muted loop playsinline>
+  <source src="cat.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<article class="card">
+        <h3>My Values</h3>
+        <p><strong>A favorite Bible verse:</strong> Matthew 5:39 — “turn the other cheek.” To me, it represents acceptance, something I want to practice and am working toward.</p>
+        <p><strong>A quality I value:</strong> Acceptance and treating others with care.</p>
+      </article>
+
+      <article class="card">
+        <h3>Right Now</h3>
+        <ul class="facts-list">
+          <li><strong>Currently learning:</strong> English and more about computers</li>
+          <li><strong>Looking forward to:</strong> Meeting my niece and family in the UK someday</li>
+          <li><strong>A goal for the future:</strong> Build my own gaming setup</li>
+        </ul>
+        <video class="vid1" autoplay muted loop playsinline>
+  <source src="right.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+      </article>
+
+      <article class="card">
+        <h3>A Favorite Memory</h3>
+        <p>I’m looking forward to the day I meet my five-year-old niece in the UK for the first time. I haven’t met her yet, and the thought of visiting my family there motivates me to do well and keep working toward my dreams.</p>
+        <video class="vid1" autoplay muted loop playsinline>
+  <source src="memory.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<br>
+<center>
+<a class="back-to-top" href="#home">Back to the top ↑</a>
+</center>
+      </article>
+
+
+</aside>
+    </div>
+  </div>
+
+</div>
+    
+  </div>
+</div>
+
+<footer class="footer">
+    <h2>Thanks for visiting!</h2>
+    <p>Made with care by Zeus Rammstein Briosos · <span id="year"></span></p>
+  </footer>
+
+<footer here lol></footer>
+<script src="script.js">
+</script>
+</body>
+</html>
